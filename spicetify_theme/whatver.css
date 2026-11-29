@@ -1,0 +1,132 @@
+
+    
+  
+/*
+ * Catppuccin Mocha — Sapphire Blue accent
+ * Spicetify user.css
+ *
+ * Main palette stays unchanged. Spotify's green accent tokens are
+ * replaced with muted Sapphire Blue; hover surfaces remain Mocha.
+ */
+
+:root {
+  /* Spicetify palette */
+  --spice-main: #1E1E2E !important;
+  --spice-sidebar: #181825 !important;
+  --spice-player: #181825 !important;
+  --spice-card: #313244 !important;
+  --spice-shadow: #11111B !important;
+  --spice-selected-row: #45475A !important;
+  --spice-button: #74C7EC !important;
+  --spice-button-active: #89B4FA !important;
+  --spice-button-disabled: #585B70 !important;
+  --spice-tab-active: #45475A !important;
+  --spice-notification: #74C7EC !important;
+  --spice-notification-error: #F38BA8 !important;
+  --spice-misc: #45475A !important;
+  --spice-text: #CDD6F4 !important;
+  --spice-subtext: #A6ADC8 !important;
+  --spice-sapphire: #74C7EC !important;
+
+  /* RGB variants used by some Spotify/Spicetify components */
+  --spice-rgb-main: 30, 30, 46 !important;
+  --spice-rgb-sidebar: 24, 24, 37 !important;
+  --spice-rgb-player: 24, 24, 37 !important;
+  --spice-rgb-card: 49, 50, 68 !important;
+  --spice-rgb-shadow: 17, 17, 27 !important;
+  --spice-rgb-selected-row: 69, 71, 90 !important;
+  --spice-rgb-button: 116, 199, 236 !important;
+  --spice-rgb-notification: 116, 199, 236 !important;
+  --spice-rgb-text: 205, 214, 244 !important;
+  --spice-rgb-subtext: 166, 173, 200 !important;
+
+  /* Spotify Encore design tokens */
+  --background-base: #1E1E2E !important;
+  --background-highlight: #313244 !important;
+  --background-press: #45475A !important;
+  --background-elevated-base: #232336 !important;
+  --background-elevated-highlight: #313244 !important;
+  --background-elevated-press: #45475A !important;
+  --background-tinted-base: #313244 !important;
+  --background-tinted-highlight: #45475A !important;
+  --background-tinted-press: #585B70 !important;
+  --text-base: #CDD6F4 !important;
+  --text-subdued: #A6ADC8 !important;
+  --text-bright-accent: #74C7EC !important;
+  --essential-base: #74C7EC !important;
+  --essential-subdued: #A6ADC8 !important;
+  --essential-bright-accent: #74C7EC !important;
+  --decorative-base: #74C7EC !important;
+  --decorative-subdued: #45475A !important;
+
+  /* Catppuccin helper variables */
+  --ctp-crust: #11111B;
+  --ctp-mantle: #181825;
+  --ctp-base: #1E1E2E;
+  --ctp-surface0: #313244;
+  --ctp-surface1: #45475A;
+  --ctp-surface2: #585B70;
+  --ctp-overlay0: #6C7086;
+  --ctp-subtext0: #A6ADC8;
+  --ctp-text: #CDD6F4;
+  --ctp-blue: #89B4FA;
+  --ctp-sapphire: #74C7EC;
+}
+
+/* Main surfaces */
+.Root,
+.Root__main-view,
+.Root__top-container,
+.main-view-container,
+.main-view-container__scroll-node,
+.main-view-container__scroll-node-child,
+.view-home,
+.playlist-playlist,
+.search-search,
+.collection,
+.Root__nav-bar,
+.Root__now-playing-bar,
+.Root__right-sidebar {
+  background-color: var(--spice-main) !important;
+  color: var(--spice-text) !important;
+}
+
+.Root__nav-bar,
+.Root__right-sidebar {
+  background-color: var(--spice-sidebar) !important;
+}
+
+/* Cards, panels and menus */
+.main-card-card,
+.card,
+.Card,
+.GenericModal,
+[role="dialog"],
+#context-menu,
+.main-contextMenu-menu,
+.popover,
+.main-dropDown-dropDown {
+  background-color: var(--spice-card) !important;
+  color: var(--spice-text) !important;
+  border-color: #45475A !important;
+}
+
+/* Text */
+body,
+.main-type-mesto,
+.main-type-ballad,
+.main-type-canon,
+.main-type-minuet,
+.main-type-finale,
+.main-type-viola,
+.encore-text-body-medium,
+.encore-text-title-medium {
+  color: var(--spice-text);
+}
+
+.main-type-ballad,
+.main-type-canon,
+.main-type-minuet,
+.main-type-finale,
+.main-type-viola,
+
